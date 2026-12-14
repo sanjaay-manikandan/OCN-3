@@ -36,8 +36,18 @@ The system is *instrumented* with:
    - Use the forward/reverse buttons in the lower left to step through iterations.  
    - Note changes in received power and BER display (eye diagram, Q factor, BER) with fiber length.
 ---
+## Tabulation
+
+<img width="1200" height="737" alt="image" src="https://github.com/user-attachments/assets/d993486c-c123-4258-90d6-bde72f296ca1" />
+
+## Output
+
+<img width="1600" height="850" alt="image" src="https://github.com/user-attachments/assets/4a6a7169-6086-4c6c-a7a4-0a3add49b9bd" />
+
+<img width="793" height="597" alt="image" src="https://github.com/user-attachments/assets/ad9e9aea-6017-488d-9a75-2cfb9d06fc71" />
+
 ## Result
 
+Thus Optiperformer software was installed and Link performance is evaluated.
+
 ---
-
-
